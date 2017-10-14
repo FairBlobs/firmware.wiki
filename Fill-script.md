@@ -4,7 +4,7 @@ mkdir tmp/
 mkdir firmware/
 git -C firmware/ init
 
-# versions 1.1.7 1.2.8 1.3.6 excluded because they don't firmware included
+# versions 1.1.7 1.2.8 1.3.6 excluded because they don't have firmware included
 set versions 1.4.2 1.5.1 1.6.2 1.7.0 1.7.1 1.8.1 1.9.3 1.10.1 1.11.1 1.13.0 17.04.8 17.05.2 17.06.4 17.07.6 17.08.1 17.09.3 17.10.1
 
 for ver in $versions
